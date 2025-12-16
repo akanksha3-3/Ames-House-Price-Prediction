@@ -155,12 +155,6 @@ df = pd.read_csv('AmesHousing.csv')
 - LinkedIn: https://www.linkedin.com/in/akanksha-waghamode-25aa9724a/ 
 - Email: akankshawaghamode2001@gmail.com
 
-## 🙏 Acknowledgments
-
-- Ames Housing Dataset creators
-- Scikit-learn and XGBoost communities
-- Open source Python ecosystem
-
 ---
 
 ⭐ **If you found this project helpful, please give it a star!** ⭐
